@@ -1,7 +1,7 @@
 # Install test of the deb packages (ci/run.sh package). Build context: a temp
 # dir with dist/ and check-install.sh. systemd is installed for its tools
 # (systemd-analyze, systemd-tmpfiles), never started: the container runs no init.
-FROM ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # hadolint ignore=DL3008 # disposable test image: distro package versions roll; only the TMB packages are under test
 RUN apt-get update \
